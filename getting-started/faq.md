@@ -5,6 +5,7 @@ description: "Common questions about MemoryString, the free slideshow app for Ma
 # FAQ
 
 Video tutorials are on the [MemoryString YouTube channel](https://www.youtube.com/@MemoryStringApp).
+Visit the [MemoryString website](https://memorystring.app/) for the product page and downloads.
 
 <details>
 
