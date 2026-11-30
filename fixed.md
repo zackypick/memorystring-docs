@@ -9,6 +9,7 @@ New features for each version are on [What's new](roadmap.md).
 ## Version 1.2.8
 
 * Save in the Mac App Store version writes the file you picked, including a show on another disk.
+* The Save panel keeps the name you type.
 * Look chips apply faster.
 * Refract Bubbles fade before the next slide, including filmstrip and accordion.
 * Refract Bubbles no longer repeat the same pattern across slides, show the previous photo, freeze while you scrub, or turn black on the Dark stage.
@@ -16,19 +17,25 @@ New features for each version are on [What's new](roadmap.md).
 * Lens Effect **None** on a slide turns bubbles off there.
 * Every lens effect fades out before the next slide.
 * Playback keeps getting ready when your Mac is low on memory.
-* Fixed crashes and freezes: dragging a slider, scrubbing music, the export chime, a cold photo border in the Library, and cache cleanup on big libraries.
+* The preview no longer freezes while it loads video frames or HEIC photos.
+* Fixed crashes and freezes: dragging a slider, scrubbing music, the export chime, a cold photo border in the Library, cache cleanup on big libraries, and Relink.
 * Undo after a delete is faster and restores everything exactly. Music undo works again.
+* Captions, Undo, and Auto Caption no longer stall on big shows.
 * Filmstrip starts vertical on TikTok, Instagram, and Pinterest, and horizontal on YouTube, Classic, Photo, and Cinema.
-* Importing several Photos albums at once asks **Keep Best** once.
+* Importing several Photos albums at once asks **Keep Best** once. **Keep Best** no longer hangs on a big import.
+* Opening Import from Photos keeps the window responsive.
 * Double-click edits a new show's opening title the first time.
 * A numbers-only date caption stays on the photo.
 * Accordion photos stay on screen while you scrub.
 * **Fit Show to Music** leaves **Music Follows Show** on. The fitted song stays.
 * The first show points at the soundtrack lane.
 * The timeline stays live on a big show.
+* Long shows no longer stall while photo series are worked out.
 * The ribbon background stays a steady gray while the photos slide. It does not flash when the backdrop photo changes.
+* Blurred backdrops fill in while you scrub, without a click.
 * A calm show fades in at the open and out at the end.
 * Scatter cards keep their size and stay on the stage.
+* The loading pill no longer sticks at 99% after you add photos to a show.
 
 ## Version 1.2.7
 
