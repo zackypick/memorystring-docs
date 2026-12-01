@@ -18,6 +18,7 @@ New features for each version are on [What's new](roadmap.md).
 * Every lens effect fades out before the next slide.
 * Playback keeps getting ready when your Mac is low on memory.
 * The preview no longer freezes while it loads video frames or HEIC photos.
+* A video clip stays steady while it is still loading, instead of jumping around.
 * Fixed crashes and freezes: dragging a slider, scrubbing music, the export chime, a cold photo border in the Library, cache cleanup on big libraries, and Relink.
 * Undo after a delete is faster and restores everything exactly. Music undo works again.
 * Captions, Undo, and Auto Caption no longer stall on big shows.
