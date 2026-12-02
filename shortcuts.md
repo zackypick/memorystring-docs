@@ -20,6 +20,8 @@ Menu items show their shortcuts too. This page lists the main keys.
 
 The red close button also quits. Untitled work with content asks **Save** / **Don't Save** / **Cancel** first.
 
+**File → Recover Unsaved Show** lists recent unsaved shows MemoryString kept, if any. If none are kept, it says **No unsaved shows**.
+
 ## Edit
 
 | Key | Action |
