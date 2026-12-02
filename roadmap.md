@@ -16,6 +16,8 @@ MemoryString is a free slideshow app for Mac. Here is what comes next, and a one
 
 Newest first.
 
+**1.2.10** No more freezes when opening, saving or adding a folder, and no more crash when dragging a slider.
+
 **1.2.9** The website download can now update itself from inside the app, and the preview stays within a memory limit.
 
 **1.2.8** Faster Look clicks, cleaner Refract Bubbles, and Fit Show to Music that leaves Music Follows Show on.

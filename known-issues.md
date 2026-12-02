@@ -4,7 +4,13 @@ description: "Things we’re working on. Updated with each release."
 
 # Known Issues
 
-As of **1.2.9**: no open issues listed.
+As of **1.2.10**: no open issues listed.
+
+Fixed in **1.2.10**:
+
+* Opening or saving a show, adding a folder, or exporting could freeze the window for a few seconds.
+* Dragging a slider could crash the app.
+* The MCP server could fail to start when turned on in Settings.
 
 Fixed in **1.2.9**:
 
