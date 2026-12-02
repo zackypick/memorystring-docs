@@ -23,9 +23,9 @@ Visit the [MemoryString website](https://memorystring.app/).
 
 Free. macOS 14 (Sonoma) or later, Apple Silicon and Intel.
 
-[Download MemoryString 1.2.9 for Mac](https://github.com/zackypick/memorystring-downloads/releases/download/v1.2.9/MemoryString-1.2.9.dmg)
+[Download MemoryString 1.2.10 for Mac](https://github.com/zackypick/memorystring-downloads/releases/download/v1.2.10/MemoryString-1.2.10.dmg)
 
-The website version updates itself from inside the app, starting with 1.2.9. If you have an older website version, download 1.2.9 once by hand. The App Store version updates through the App Store. More in the [FAQ](getting-started/faq.md).
+The website version updates itself from inside the app, starting with 1.2.9. If you have an older website version, download the latest one once by hand. The App Store version updates through the App Store. More in the [FAQ](getting-started/faq.md).
 
 <a href="https://www.youtube.com/@MemoryStringApp" class="button secondary" data-icon="youtube">Watch on YouTube</a> <a href="https://www.tiktok.com/@memorystring" class="button secondary" data-icon="tiktok">Follow on TikTok</a> <a href="https://x.com/memorystringapp" class="button secondary" data-icon="x">Follow on X</a> <a href="https://alternativeto.net/software/memorystring/about/" class="button secondary">AlternativeTo</a>
 
