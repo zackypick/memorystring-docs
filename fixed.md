@@ -6,6 +6,14 @@ description: "What we fixed, by version."
 
 New features for each version are on [What's new](roadmap.md).
 
+## Version 1.2.10
+
+* Opening or saving a show, adding a folder, or exporting no longer freezes the window for a few seconds.
+* Fixed a crash when dragging a slider.
+* The MCP server starts when you turn it on in Settings.
+
+On the Mac App Store, 1.2.10 replaces 1.2.9 and includes all of its fixes below.
+
 ## Version 1.2.9
 
 * The preview no longer grows to many gigabytes of memory on long shows. It stays within a limit.
