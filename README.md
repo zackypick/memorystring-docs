@@ -14,8 +14,6 @@ Video and image assets in `.gitbook/assets/` stay here so GitBook embeds keep wo
 
 If the App Store is not an option, [Download MemoryString for Mac](https://github.com/zackypick/memorystring-downloads/releases/latest/download/MemoryString.dmg).
 
-The website version updates from inside the app, starting with 1.2.9 (download it once by hand if you have an older one). The App Store version updates through the App Store.
-
 ## Video tutorials
 
 [MemoryString YouTube channel](https://www.youtube.com/@MemoryStringApp).

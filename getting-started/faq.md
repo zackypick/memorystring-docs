@@ -206,7 +206,7 @@ If you have a whole trip and you do not want to pick the shots yourself, that is
 
 Yes. [Download MemoryString for Mac](https://github.com/zackypick/memorystring-downloads/releases/latest/download/MemoryString.dmg).
 
-You can also get it on the [Mac App Store](https://www.codebyz.com/api/go/memory-string-app-store?from=gitbook-faq). You can rate the app there too. How each version updates is in the next question.
+You can also get it on the [Mac App Store](https://www.codebyz.com/api/go/memory-string-app-store?from=gitbook-faq). You can rate the app there too. How updates work is in the next question.
 
 </details>
 
@@ -218,7 +218,7 @@ It depends on where you got it.
 
 **Mac App Store:** updates come through the App Store, as for any other app.
 
-**Website download (DMG):** version 1.2.9 is the first one that can update itself. If you have 1.2.8 or earlier from the website, [download the latest version](https://github.com/zackypick/memorystring-downloads/releases/latest/download/MemoryString.dmg) once by hand. After that, updates are offered inside the app.
+**Website download (DMG):** updates are offered inside the app.
 
 In the website version:
 
@@ -233,7 +233,7 @@ In the website version:
 
 <summary>Can I recover an unsaved show?</summary>
 
-Yes, from MemoryString 1.2.8. MemoryString keeps unsaved shows and can bring them back.
+Yes. MemoryString keeps unsaved shows and can bring them back.
 
 When you open the app, if a show was never saved to a file, MemoryString can ask **Recover your unsaved show?**. The alert names the date and how many clips it has. Choose **Recover** to open it, or **Not Now** to skip it this time. Check **Don't remind me about this show** if you do not want to be asked about that show again.
 
