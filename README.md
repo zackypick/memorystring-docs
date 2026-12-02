@@ -1,5 +1,7 @@
 # MemoryString docs (Git Sync source)
 
+Turns your photos and videos into beautiful slideshows in minutes.
+
 **Canonical documentation:** [https://docs.memorystring.app](https://docs.memorystring.app)
 
 This repository is the Git Sync source for the published GitBook site. Please index that site, not these markdown files.
