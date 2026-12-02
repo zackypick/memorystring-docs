@@ -21,6 +21,7 @@ You always edit a `.memorystring` project file.
 - **File → New** (**⌘N**). **⌘W** or the red close button quits. Untitled work with content asks **Save** / **Don't Save** / **Cancel** first.
 - **File → Open…** (**⌘O**), **Open Recent**, or drop a `.memorystring` file on the window.
 - The app autosaves after you save once. Use **⌘S** / **⇧⌘S** anytime. **⌘Q** also asks to save untitled work.
+- If a show was never saved to a file, MemoryString keeps it and can bring it back. When you open the app it can ask **Recover your unsaved show?**. Choose **Recover** or **Not Now**. You can also open a kept show later with **File → Recover Unsaved Show**.
 
 Watch [Save and open projects](https://youtu.be/R0rdqTwATEY).
 
