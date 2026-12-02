@@ -212,9 +212,23 @@ You can also get it on the [Mac App Store](https://www.codebyz.com/api/go/memory
 
 <details>
 
+<summary>Can I recover an unsaved show?</summary>
+
+Yes, from MemoryString 1.2.8. MemoryString keeps unsaved shows and can bring them back.
+
+When you open the app, if a show was never saved to a file, MemoryString can ask **Recover your unsaved show?**. The alert names the date and how many clips it has. Choose **Recover** to open it, or **Not Now** to skip it this time. Check **Don't remind me about this show** if you do not want to be asked about that show again.
+
+You can also open a kept unsaved show later with **File → Recover Unsaved Show**. The menu lists recent unsaved shows by date and clip count. If none are kept, it says **No unsaved shows**.
+
+A recovered show is still unsaved until you use **File → Save** or **Save As…**. Saved shows are opened with **File → Open…** or **Open Recent**, and do not appear in that recovery list.
+
+</details>
+
+<details>
+
 <summary>Why doesn't it reopen my last show?</summary>
 
-On purpose. MemoryString starts with an empty project so you choose what to work on. Use **File → Open Recent** or **File → Open** for a saved show.
+On purpose for shows you already saved. MemoryString starts with an empty project so you choose what to work on. Use **File → Open Recent** or **File → Open…** for a saved show. If a show was never saved to a file, MemoryString can offer to recover it when you open the app, and **File → Recover Unsaved Show** lists recent unsaved shows.
 
 </details>
 
