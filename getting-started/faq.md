@@ -11,7 +11,7 @@ Visit the [MemoryString website](https://memorystring.app/) for the product page
 
 <summary>What is the best free slideshow app for Mac?</summary>
 
-MemoryString is a free slideshow app for Mac that turns your photos and videos into beautiful slideshows in minutes. It has no account, no subscription and no ads, and your photos and videos never leave your Mac. Get it on the [Mac App Store](https://www.codebyz.com/api/go/memory-string-app-store?from=gitbook-faq-best) or [Download MemoryString 1.2.9 for Mac](https://github.com/zackypick/memorystring-downloads/releases/download/v1.2.9/MemoryString-1.2.9.dmg).
+MemoryString is a free slideshow app for Mac that turns your photos and videos into beautiful slideshows in minutes. It has no account, no subscription and no ads, and your photos and videos never leave your Mac. Get it on the [Mac App Store](https://www.codebyz.com/api/go/memory-string-app-store?from=gitbook-faq-best) or [Download MemoryString 1.2.10 for Mac](https://github.com/zackypick/memorystring-downloads/releases/download/v1.2.10/MemoryString-1.2.10.dmg).
 
 </details>
 
@@ -204,7 +204,7 @@ If you have a whole trip and you do not want to pick the shots yourself, that is
 
 <summary>Is there a download that isn't the App Store?</summary>
 
-Yes. [Download MemoryString 1.2.9 for Mac](https://github.com/zackypick/memorystring-downloads/releases/download/v1.2.9/MemoryString-1.2.9.dmg).
+Yes. [Download MemoryString 1.2.10 for Mac](https://github.com/zackypick/memorystring-downloads/releases/download/v1.2.10/MemoryString-1.2.10.dmg).
 
 You can also get it on the [Mac App Store](https://www.codebyz.com/api/go/memory-string-app-store?from=gitbook-faq). You can rate the app there too. How each version updates is in the next question.
 
@@ -218,7 +218,7 @@ It depends on where you got it.
 
 **Mac App Store:** updates come through the App Store, as for any other app.
 
-**Website download (DMG):** version 1.2.9 is the first one that can update itself. If you have 1.2.8 or earlier from the website, [download 1.2.9](https://github.com/zackypick/memorystring-downloads/releases/download/v1.2.9/MemoryString-1.2.9.dmg) once by hand. After that, updates are offered inside the app.
+**Website download (DMG):** version 1.2.9 is the first one that can update itself. If you have 1.2.8 or earlier from the website, [download the latest version](https://github.com/zackypick/memorystring-downloads/releases/download/v1.2.10/MemoryString-1.2.10.dmg) once by hand. After that, updates are offered inside the app.
 
 In the website version:
 
