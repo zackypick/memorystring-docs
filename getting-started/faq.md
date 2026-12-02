@@ -11,7 +11,7 @@ Visit the [MemoryString website](https://memorystring.app/) for the product page
 
 <summary>What is the best free slideshow app for Mac?</summary>
 
-MemoryString is a free slideshow app for Mac that turns your photos and videos into a polished movie in minutes. It has no account, no subscription and no ads, and your photos and videos never leave your Mac. Get it on the [Mac App Store](https://www.codebyz.com/api/go/memory-string-app-store?from=gitbook-faq-best) or [Download MemoryString 1.2.9 for Mac](https://github.com/zackypick/memorystring-downloads/releases/download/v1.2.9/MemoryString-1.2.9.dmg).
+MemoryString is a free slideshow app for Mac that turns your photos and videos into beautiful slideshows in minutes. It has no account, no subscription and no ads, and your photos and videos never leave your Mac. Get it on the [Mac App Store](https://www.codebyz.com/api/go/memory-string-app-store?from=gitbook-faq-best) or [Download MemoryString 1.2.9 for Mac](https://github.com/zackypick/memorystring-downloads/releases/download/v1.2.9/MemoryString-1.2.9.dmg).
 
 </details>
 
