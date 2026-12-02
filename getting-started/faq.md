@@ -11,7 +11,7 @@ Visit the [MemoryString website](https://memorystring.app/) for the product page
 
 <summary>What is the best free slideshow app for Mac?</summary>
 
-MemoryString is a free slideshow app for Mac that turns your photos and videos into a polished movie in minutes. It has no account, no subscription and no ads, and your photos and videos never leave your Mac. Get it on the [Mac App Store](https://www.codebyz.com/api/go/memory-string-app-store?from=gitbook-faq-best) or [Download MemoryString 1.2.8 for Mac](https://github.com/zackypick/memorystring-downloads/releases/download/v1.2.8/MemoryString-1.2.8.dmg).
+MemoryString is a free slideshow app for Mac that turns your photos and videos into a polished movie in minutes. It has no account, no subscription and no ads, and your photos and videos never leave your Mac. Get it on the [Mac App Store](https://www.codebyz.com/api/go/memory-string-app-store?from=gitbook-faq-best) or [Download MemoryString 1.2.9 for Mac](https://github.com/zackypick/memorystring-downloads/releases/download/v1.2.9/MemoryString-1.2.9.dmg).
 
 </details>
 
@@ -204,9 +204,42 @@ If you have a whole trip and you do not want to pick the shots yourself, that is
 
 <summary>Is there a download that isn't the App Store?</summary>
 
-Yes. [Download MemoryString 1.2.8 for Mac](https://github.com/zackypick/memorystring-downloads/releases/download/v1.2.8/MemoryString-1.2.8.dmg).
+Yes. [Download MemoryString 1.2.9 for Mac](https://github.com/zackypick/memorystring-downloads/releases/download/v1.2.9/MemoryString-1.2.9.dmg).
 
-You can also get it on the [Mac App Store](https://www.codebyz.com/api/go/memory-string-app-store?from=gitbook-faq). Updates come from there, and you can rate the app.
+You can also get it on the [Mac App Store](https://www.codebyz.com/api/go/memory-string-app-store?from=gitbook-faq). You can rate the app there too. How each version updates is in the next question.
+
+</details>
+
+<details>
+
+<summary>How do I update MemoryString?</summary>
+
+It depends on where you got it.
+
+**Mac App Store:** updates come through the App Store, as for any other app.
+
+**Website download (DMG):** version 1.2.9 is the first one that can update itself. If you have 1.2.8 or earlier from the website, [download 1.2.9](https://github.com/zackypick/memorystring-downloads/releases/download/v1.2.9/MemoryString-1.2.9.dmg) once by hand. After that, updates are offered inside the app.
+
+In the website version:
+
+* MemoryString checks for a new version when it opens and when you come back to it, at most about once a day. It never installs anything on its own.
+* When a newer version is out, a **New version available** sheet shows what is new. Choose **Update** to download it, or **Not now** to skip it for the moment. A small **Update available** link stays at the bottom of the window.
+* You can check yourself any time with **MemoryString → Check for Updates…**. If you are current, it says **You're up to date.**
+* When the download is ready, a card asks you to **Restart**. Your project reopens where you left off. Choose **Later** and the update installs when you quit.
+
+</details>
+
+<details>
+
+<summary>Can I recover an unsaved show?</summary>
+
+Yes, from MemoryString 1.2.8. MemoryString keeps unsaved shows and can bring them back.
+
+When you open the app, if a show was never saved to a file, MemoryString can ask **Recover your unsaved show?**. The alert names the date and how many clips it has. Choose **Recover** to open it, or **Not Now** to skip it this time. Check **Don't remind me about this show** if you do not want to be asked about that show again.
+
+You can also open a kept unsaved show later with **File → Recover Unsaved Show**. The menu lists recent unsaved shows by date and clip count. If none are kept, it says **No unsaved shows**.
+
+A recovered show is still unsaved until you use **File → Save** or **Save As…**. Saved shows are opened with **File → Open…** or **Open Recent**, and do not appear in that recovery list.
 
 </details>
 
@@ -214,7 +247,7 @@ You can also get it on the [Mac App Store](https://www.codebyz.com/api/go/memory
 
 <summary>Why doesn't it reopen my last show?</summary>
 
-On purpose. MemoryString starts with an empty project so you choose what to work on. Use **File → Open Recent** or **File → Open** for a saved show.
+On purpose for shows you already saved. MemoryString starts with an empty project so you choose what to work on. Use **File → Open Recent** or **File → Open…** for a saved show. If a show was never saved to a file, MemoryString can offer to recover it when you open the app, and **File → Recover Unsaved Show** lists recent unsaved shows.
 
 </details>
 

@@ -10,7 +10,9 @@ Video and image assets in `.gitbook/assets/` stay here so GitBook embeds keep wo
 
 [**Mac App Store**](https://www.codebyz.com/api/go/memory-string-app-store?from=gitbook-readme): free. macOS 14 (Sonoma) or later, Apple Silicon and Intel.
 
-If the App Store is not an option, [Download MemoryString 1.2.8 for Mac](https://github.com/zackypick/memorystring-downloads/releases/download/v1.2.8/MemoryString-1.2.8.dmg).
+If the App Store is not an option, [Download MemoryString 1.2.9 for Mac](https://github.com/zackypick/memorystring-downloads/releases/download/v1.2.9/MemoryString-1.2.9.dmg).
+
+The website version updates from inside the app, starting with 1.2.9 (download it once by hand if you have an older one). The App Store version updates through the App Store.
 
 ## Video tutorials
 
