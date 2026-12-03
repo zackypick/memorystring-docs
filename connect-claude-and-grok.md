@@ -91,6 +91,6 @@ Cursor uses `~/.cursor/mcp.json`, the same file as the Grok Build Agents Window.
 
 ## Privacy
 
-If you only use the connection to run MemoryString, telling it which folder or Photos album to use, how long the show should be, which look to apply, and what captions and titles to add, the show stays on your Mac. There is no risk from that.
+If you only ask it to drive MemoryString, the show stays on your Mac. There is no risk from that.
 
 If you ask the AI to look through your photos or locations itself, that content enters the model's context. You cannot fully control or audit what it does with it.
