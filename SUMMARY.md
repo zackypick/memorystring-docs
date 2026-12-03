@@ -42,6 +42,7 @@
 * [Credits](credits.md)
 * [Support me](support-me.md)
 * [MCP Server](mcp.md)
+* [Connect MemoryString to Claude and Grok](connect-claude-and-grok.md)
 
 ## Links
 

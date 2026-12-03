@@ -20,6 +20,8 @@ Let an agent drive the open project: import, restyle, scrub, and export, without
 
 Closing MemoryString disconnects the client.
 
+To connect Claude Desktop, Grok Build, or Cursor, see [Connect MemoryString to Claude and Grok](connect-claude-and-grok.md).
+
 Default **Port** is **18765**. If status shows the port is already in use, pick another number.
 
 ## Token
