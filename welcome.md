@@ -19,11 +19,11 @@ Visit the [MemoryString website](https://memorystring.app/).
 
 ## Get it
 
-<a href="https://www.codebyz.com/api/go/memory-string-app-store?from=gitbook-welcome" class="button">Download on the Mac App Store</a>
+<a href="https://github.com/zackypick/memorystring-downloads/releases/latest/download/MemoryString.dmg" class="button">Download for Mac</a>
 
-Free. macOS 14 (Sonoma) or later, Apple Silicon and Intel.
+Free, and it updates itself from inside the app. macOS 14 (Sonoma) or later, Apple Silicon and Intel.
 
-[Download MemoryString for Mac](https://github.com/zackypick/memorystring-downloads/releases/latest/download/MemoryString.dmg)
+Also on the [Mac App Store](https://www.codebyz.com/api/go/memory-string-app-store?from=gitbook-welcome).
 
 <a href="https://www.youtube.com/@MemoryStringApp" class="button secondary" data-icon="youtube">Watch on YouTube</a> <a href="https://www.tiktok.com/@memorystring" class="button secondary" data-icon="tiktok">Follow on TikTok</a> <a href="https://x.com/memorystringapp" class="button secondary" data-icon="x">Follow on X</a> <a href="https://alternativeto.net/software/memorystring/about/" class="button secondary">AlternativeTo</a>
 
