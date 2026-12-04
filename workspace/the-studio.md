@@ -42,7 +42,7 @@ Toolbar **+** (near the project name) is **Photos & Videos…**, **Import from P
 
 ## Library
 
-Photos and videos for this show. The column splits into **Takes** (the show grid) and **Outtakes** (in the project, off the show). Calendar sort, captions bubble, the stacked-slides **Show** menu (**Make Long story short**, **Keep Best Shots…**, **Auto Trim Videos…**, **Mute Noisy Videos**, **Fit Show to Music**, and more), and **+** sit on the header. **File → Import from Photos…** is on **+** too.
+Photos and videos for this show. The column splits into **Takes** (the show grid) and **Outtakes** (in the project, off the show). Calendar sort, captions bubble, the stacked-slides **Show** menu (**Long Story Short…**, **Keep Best Shots…**, **Auto Trim Videos…**, **Mute Noisy Videos**, **Fit Show to Music**, and more), and **+** sit on the header. **File → Import from Photos…** is on **+** too.
 
 ![Library: Takes on top, Outtakes below](../.gitbook/assets/library-photos.png)
 
@@ -79,6 +79,10 @@ Style, Titles, Audio, and Format in **Essential**. **Studio** adds **Motion** an
 ![Inspector in Studio: Style, Titles, Motion, Audio, Format](../.gitbook/assets/window-inspector-studio.gif)
 
 The Inspector toggle (**⌥⌘I**) slides the column open and closed.
+
+To make the Inspector wider or narrower, drag its left edge. The pointer turns into a resize arrow over the edge. It stops where the Look swatches still fit four to a row, and before it crowds the preview. MemoryString remembers the width the next time you open it. Double-click the edge to go back to the default width.
+
+<!-- SNAPSHOT NEEDED: The Inspector's left edge with the resize pointer and hover line showing, Style tab open, our-memories demo show on the preview. -->
 
 More: [Essential and Studio](essential-studio.md).
 

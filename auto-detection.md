@@ -8,8 +8,8 @@ These tools help with a messy camera roll. Your photos and videos never leave yo
 
 ## The helpers
 
-- **[Long story short](long-story-short.md)**: Builds a movie of the length you pick from your best shots. Uses Keep Best and Auto Trim. The rest go to **Outtakes**.
-- **Keep Best Shots**: From similar burst photos, keep the strongest shot (on a large import, sometimes a second, wider one). Extras move to **Outtakes** (still in the project, not in the show). Import may ask; **Library** Show menu anytime. Default: **Keep Best**. Undo **⌘Z**.
+- **[Long Story Short](long-story-short.md)**: Builds a movie of the length you pick from your best shots. Uses Keep Best and Auto Trim. The rest go to **Outtakes**.
+- **Keep Best Shots**: From similar burst photos, keep the strongest shot (on a large import, sometimes a second, wider one), and set aside blurry or unusable photos. Extras move to **Outtakes** (still in the project, not in the show). Import may ask; **Library** Show menu anytime. Default: **Keep Best**. Undo **⌘Z**.
 - **Auto Trim**: About four seconds from the middle of a video clip, with up to about one second nudge toward a face. Right-click or **Library** Show menu, not on import. After it runs, use **Reset Video Duration** to restore full length. Undo **⌘Z**.
 - **Video mute**: On import, quiet clips with only room noise so music can lead.
 - **Orientation**: Turns sideways and upside-down photos and videos upright while they import, before they land on the timeline. Original files stay as shot.
@@ -20,13 +20,19 @@ These tools help with a messy camera roll. Your photos and videos never leave yo
 
 ## Keep Best Shots
 
-When several photos are the same moment in the same framing, MemoryString can keep the one with open eyes, a smile, sharpness, and good exposure. A different pose stays in the show. On a large import it can also keep a second, wider shot from that moment.
+When several photos are the same moment in the same framing, MemoryString can keep the one with open eyes, a smile, sharpness, and good exposure. It skips a blink or a blown-out frame when a good one exists. A different pose stays in the show. On a large import it can also keep a second, wider shot from that moment.
 
-**When:** during **import**, before the show is built, MemoryString compares similar shots, then asks. Anytime later from **Library** Show menu → **Keep Best Shots…**. Videos are not included.
+Keep Best also sets aside photos that are not worth showing: blurry shots, frames that are almost black or almost white, tiny images, screenshots, and photos of receipts. It leans careful. A sharp face on a soft background, a night shot, and a photo of a sign stay. A slightly soft photo that is the only shot of its moment stays too.
 
-**The dialog** shows how many groups and extra shots. **Keep the best shot only?** Default button: **Keep Best**. **Keep All** leaves every photo.
+**When:** during **import**, before the show is built, MemoryString compares similar shots, then asks. It asks even when it found only blurry or unusable photos. Anytime later from **Library** Show menu → **Keep Best Shots…**. Videos are not included. On a Mac that is low on free memory, Keep Best takes a little longer but finds the same groups.
+
+**The dialog** is titled **Keep best shots?** and says what it found, for example **We found 3 similar groups (5 extra shots) and 4 blurry or unusable photos. Keep the best only? You can undo with ⌘Z.** A part with nothing in it is left out. Default button: **Keep Best**. **Keep All** leaves every photo.
+
+<!-- SNAPSHOT NEEDED: The Keep best shots? dialog with the new sentence ("We found N similar groups (N extra shots) and N blurry or unusable photos…"). Import assets/demo/our-memories into a new project; the demo has similar shots. Replaces .gitbook/assets/keep-best-import-prompt.png, which shows the old "The show will have X out of Y shots" wording. -->
 
 ![Keep Best import prompt: Keep All or Keep Best](../.gitbook/assets/keep-best-import-prompt.png)
+
+After **Keep Best**, the status bar reads **Kept best: N to Outtakes**.
 
 {% hint style="info" %}
 Other shots move to **Outtakes**. Undo with **⌘Z**.
@@ -83,7 +89,7 @@ Sideways and upside-down photos and videos are turned upright on their own. The 
 
 **When:** during import, while the loader is up: **+**, Finder drop, paste, folders, and **Import from Photos…**. The line under the title reads **Straightening N of M...**. The show lands already upright.
 
-**Long story short** turns the shots it keeps, after **Reviewing**, before the movie is laid out. Extras added to reach the length are turned the same way.
+**Long Story Short** turns the shots it keeps before the movie is laid out. Extras added to reach the length are turned the same way. A photo that was saved on its side is turned before it is judged, so its smile, eyes and focus are read the right way up.
 
 **Opening a show:** turns this Mac already knows are applied before the timeline appears, so the length does not change a moment later. Photos this Mac has never checked are turned shortly after the show opens.
 

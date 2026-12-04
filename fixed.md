@@ -6,6 +6,27 @@ description: "What we fixed, by version."
 
 New features for each version are on [What's new](roadmap.md).
 
+## Version 1.2.11
+
+* **Long Story Short** no longer puts the same photo in the show twice when the project holds two copies of it.
+* **Long Story Short** keeps a photo that only has a file date next to the photos taken that day, instead of in the middle of another day.
+* A **Long Story Short** show no longer opens or closes on a multi-photo group.
+* **Keep Best** still finds similar shots when your Mac is low on free memory. It takes a little longer instead of skipping them.
+* Dragging photos to reorder the **Library** drops them where you aim. A group dropped back in its own place stays put, and a full group no longer splits when it cannot take another photo.
+* A full group shakes again in the **Library** when it cannot take another photo.
+* **Relink** works in one click, can fix a whole folder at once, updates the preview and **Timeline** right away, and is remembered after a restart.
+* In the Mac App Store version, export no longer fails at the very end because the folder could not be written to. It asks for the folder before rendering.
+* A finished export is kept, and shown in Finder, if it cannot be moved into your folder at the end.
+* Export stops before it starts when a photo or video is missing, instead of making a movie with blank slides.
+* Dragging many photos from Photos no longer freezes the window for a moment.
+* Fixed short freezes while the preview was drawing faces, and while the website download checked for an update.
+* After you scrub, the photo on stage turns sharp within a second, without another click.
+* The color glow around the preview has smooth gradients, and colors no longer turn grey where they blend.
+* On the **Timeline**, a whole selected group and one selected seat no longer look alike.
+* Look names such as **Golden Hour** no longer shrink to fit their chip. The Inspector starts wider, and **Library** thumbnails start one size smaller.
+
+On the Mac App Store, 1.2.11 replaces 1.2.10 and includes all of its fixes below.
+
 ## Version 1.2.10
 
 * Opening or saving a show, adding a folder, or exporting no longer freezes the window for a few seconds.

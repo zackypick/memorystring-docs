@@ -49,7 +49,11 @@ Dragging the playhead shows a blue time chip. **←** / **→** nudge (~0.1s); *
 
 Drag clips on the photo lane. From **Library**: gap = insert/move; drop on slide or group seat = **Replace**; the opening-card tile sets its background. Music reorders on the **Audioline**.
 
-First click on a group selects the whole window. Second click on a thumb selects one seat. See [Organizing](organizing.md#in-group-photos-and-videos).
+You can also drag between the **Timeline** and the two halves of the **Library**. Drag a photo from **Takes** or **Outtakes** onto the strip to move it there; an outtake dropped on the strip goes back into the show. Drag a slide from the strip down into **Outtakes** to take it out of the show; the **Outtakes** pane lights up when the pointer is over it. A whole group moves as one block. A group that is already full refuses with a little shake. Each drag is one **⌘Z**.
+
+<!-- SNAPSHOT NEEDED: A slide being dragged from the Timeline down into the Outtakes pane, with the Outtakes pane lit up. Use the our-memories demo show. A short looping GIF would show it best. -->
+
+First click on a group selects the whole window. Second click on a thumb selects one seat. The two look different: the whole group gets a ring around the cell, and a single seat is highlighted on its own. See [Organizing](organizing.md#in-group-photos-and-videos).
 
 Select a clip and drag **edge grips**:
 

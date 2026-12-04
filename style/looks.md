@@ -8,6 +8,8 @@ A **Look** sets the whole movie style from one chip in Inspector → **Style**: 
 
 ![Style tab: Look chips, Energy, Photo Size, and Stage](../.gitbook/assets/inspector-style.png)
 
+<!-- SNAPSHOT NEEDED: Inspector → Style with the eight Look chips, where the old Polaroid chip now reads "Instant", at the new wider default Inspector width. Our-memories demo show on the preview. Replaces .gitbook/assets/inspector-looks.png and .gitbook/assets/inspector-style.png, which still show "Polaroid". -->
+
 ![Eight Look chips](../.gitbook/assets/inspector-looks.png)
 
 ![Energy, Photo Size, and Stage Intensity](../.gitbook/assets/inspector-masters.png)
@@ -34,11 +36,11 @@ Minimal style. White mat, soft shadow, **Large** Photo Size, grayscale backdrop,
 
 ![Clean Look example frame](../.gitbook/assets/look-clean.jpg)
 
-### Polaroid
+### Instant
 
 Instant-print feel. White mat with thick bottom margin, curl, gentle wind, playful transitions (card flip, slide, sparks, contact sheet). Dense stacks; carousel; **Perspective Pair** every 8.
 
-![Polaroid Look example frame](../.gitbook/assets/look-polaroid.jpg)
+![Instant Look example frame](../.gitbook/assets/look-polaroid.jpg)
 
 ### Vintage
 
@@ -94,7 +96,7 @@ Sets size for single slides. Groups may fit slightly smaller to stay on stage. [
 
 ## Stage
 
-**Dark** (black) or **Light** (cream gallery). Inspector → **Style**, under Photo Size. A new show is **Clean** on **Light**. **Cinematic** is the Look that starts on **Dark**. **Polaroid** and **Golden Hour** keep a colored backdrop. The other Looks use grayscale. Changing Stage marks Style as **Custom**.
+**Dark** (black) or **Light** (cream gallery). Inspector → **Style**, under Photo Size. A new show is **Clean** on **Light**. **Cinematic** is the Look that starts on **Dark**. **Instant** and **Golden Hour** keep a colored backdrop. The other Looks use grayscale. Changing Stage marks Style as **Custom**.
 
 **Studio:** **Stage Intensity** under Dark / Light controls how strong the stage background reads. Photos in front are not dimmed. Preview and export match.
 

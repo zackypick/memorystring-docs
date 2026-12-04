@@ -18,6 +18,18 @@ Use menus, drag-and-drop, paste, or **Import from Photos…**.
 
 Folder and Finder imports stay **linked** to originals. If you move or delete an original, the clip breaks until you relink.
 
+### Relink missing photos and videos
+
+A clip whose original is gone shows a warning triangle. When you open a show with missing files, a card at the top of the preview says **N items are missing** with a **Relink…** button. The show stays usable behind it.
+
+- Click the triangle on a clip, or **Relink…** on the card, or choose **File → Relink Missing Media…**
+- Pick the file, or the folder the files moved to. A folder fixes every missing clip in it by file name. Picking one file also fixes its neighbours from the same folder.
+- The preview and **Timeline** update right away, and MemoryString remembers the access, so the clip still works after you quit and reopen.
+
+Export checks for missing files before it starts and tells you which ones to relink, instead of rendering blank slides.
+
+<!-- SNAPSHOT NEEDED: The "N items are missing · Relink…" card at the top of the preview. Import assets/demo/our-memories from a copy of the folder, save the show, close it, rename or move one or two photos in that copy, then reopen the show. -->
+
 **Photos.app** media is **copied** into MemoryString's own storage on your Mac, because Photos does not let apps link to its files. Pasted images with no file are copied the same way.
 
 - Toolbar or **Library** **+** → **Photos & Videos…**, or **File → Import Media…**
@@ -26,7 +38,7 @@ Folder and Finder imports stay **linked** to originals. If you move or delete an
 - **Edit → Paste** (**⌘V**): files, folders, images from other apps, or screenshots. A `.memorystring` file **opens** when pasted.
 - Drop media on the empty preview to start.
 
-Adding media (including drops and paste) waits while an import, **Long story short**, or opening a saved show is in progress.
+Adding media (including drops and paste) waits while an import, **Long Story Short**, or opening a saved show is in progress.
 
 **Photos:** `.jpg` / `.jpeg` / `.jfif`, `.png`, `.heic` / `.heif`, `.tif` / `.tiff`, `.webp`, `.bmp`, `.gif`  
 **Videos:** `.mp4`, `.mov`, `.m4v`, `.avi`, `.mkv`, `.mpg` / `.mpeg`, `.m2v`
@@ -38,13 +50,13 @@ Videos show a play badge and duration. Multi-select shows a count.
 **Essential:** after import, if the **Library** was empty or already **Oldest First**, new stills auto-sort **Oldest First (Story Order)**. **Studio** does not. **⌘Z** undoes.
 
 {% hint style="info" %}
-**Keep Best Shots** may ask after import when photos of the same moment appear. A different pose is not flagged. **Keep Best** (default) or **Keep All**. Extras go to **Outtakes**. Undo **⌘Z**. Videos are not Keep Best targets. Prompt waits until import loader clears. Videos are not auto-trimmed on import. Use **Auto Trim** from a clip menu or the **Library** Show menu. Sideways and upside-down photos and videos are turned upright during import, before they land. See [Auto detection](auto-detection.md#keep-best-shots) and [Orientation](auto-detection.md#orientation).
+**Keep Best Shots** may ask after import when photos of the same moment appear, or when some photos are blurry or unusable (screenshots, receipts, nearly black frames). A different pose is not flagged. **Keep Best** (default) or **Keep All**. Extras go to **Outtakes**. Undo **⌘Z**. Videos are not Keep Best targets. Prompt waits until import loader clears. Videos are not auto-trimmed on import. Use **Auto Trim** from a clip menu or the **Library** Show menu. Sideways and upside-down photos and videos are turned upright during import, before they land. See [Auto detection](auto-detection.md#keep-best-shots) and [Orientation](auto-detection.md#orientation).
 {% endhint %}
 
 ![Keep Best import prompt: Keep All or Keep Best](../.gitbook/assets/keep-best-import-prompt.png)
 
 {% hint style="info" %}
-An import that would put more than **150** photos and videos on the show asks first: **Long story short**, **Import all**, or **Cancel**. See [Long story short](long-story-short.md#large-imports).
+An import that would put more than **150** photos and videos on the show asks first: **Long story short**, **Import all**, or **Cancel**. See [Long Story Short](long-story-short.md#large-imports).
 {% endhint %}
 
 ## Import from Photos
@@ -112,9 +124,9 @@ First import into a new show (opening title **Memories**) can set project name a
 
 ![Outtakes bin with three photos](../.gitbook/assets/library-outtakes.png)
 
-Header shows count when not empty. **Outtakes** holds shots in the project but not on the show, from **Keep Best**, [Long story short](long-story-short.md), or **Move to Outtakes**. On a group, **Move to Outtakes** moves one seat; **Entire group ▸** moves all. Empty: **Nothing discarded.**
+Header shows count when not empty. **Outtakes** holds shots in the project but not on the show, from **Keep Best**, [Long Story Short](long-story-short.md), or **Move to Outtakes**. On a group, **Move to Outtakes** moves one seat; **Entire group ▸** moves all. Empty: **Nothing discarded.**
 
-Click selects; preview stays on the current slide. Drag up to return to the show. That photo’s focus is found on the way back, so a face does not stay in the middle of the frame. A large drop does not freeze the window. Drop on the opening card sets its background. Right-click **Peek**, **Move to Takes**, or **Remove from Project**. Calendar sort sorts **Outtakes** too. **Shuffle** is show-only.
+Click selects; preview stays on the current slide. Drag up to return to the show, or drag straight onto the **Timeline** to put it at a spot in the show. A slide dragged from the **Timeline** down into **Outtakes** leaves the show the same way; the **Outtakes** pane lights up when the pointer is over it. Groups move as one block. Each move is one **⌘Z**. That photo’s focus is found on the way back, so a face does not stay in the middle of the frame. A large drop does not freeze the window. Drop on the opening card sets its background. Right-click **Peek**, **Move to Takes**, or **Remove from Project**. Calendar sort sorts **Outtakes** too. **Shuffle** is show-only.
 
 **Peek** inspects a parked shot over the preview without putting it in the show or moving the playhead. Double-click an Outtake, or right-click → **Peek**. Click other Outtakes to switch. Leave with **Close** (bottom-right), **Esc**, **Play**, or a Take click. Space on a peeked video plays that clip only.
 
@@ -147,9 +159,9 @@ See [Titles and captions](intro-captions.md#auto-caption).
 
 The stacked-slides icon (not ⋯) opens **Show**.
 
-![Library Show menu: Make Long story short, Videos, Audio](../.gitbook/assets/library-options-menu.png)
+![Library Show menu: Long Story Short, Keep Best Shots, Videos, Audio](../.gitbook/assets/library-options-menu.png)
 
-- **Show**: **Make Long story short**, **Shuffle Transitions**, **Reset Slide Durations**, **Keep Best Shots…**
+- **Show**: **Long Story Short…**, **Keep Best Shots…**, **Shuffle Transitions**, **Reset Slide Durations**
 - **Videos**: **Auto Trim Videos…**, **Reset Video Durations**, **Mute Noisy Videos**, **Mute All Videos**, **Unmute All Videos**
 - **Audio**: **Fit Show to Music**, **Extend to Fill**. See [Music](music.md#length)
 

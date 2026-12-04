@@ -4,7 +4,14 @@ description: "Things we’re working on. Updated with each release."
 
 # Known Issues
 
-As of **1.2.10**: no open issues listed.
+As of **1.2.11**: no open issues listed.
+
+Fixed in **1.2.11**:
+
+* Library drag to reorder could drop photos in the wrong place or split a full group.
+* Relink could fail to fix a missing photo, or not update the preview.
+* In the Mac App Store version, export could fail at the very end when saving next to the show.
+* Dragging many photos from Photos could freeze the window for a moment.
 
 Fixed in **1.2.10**:
 

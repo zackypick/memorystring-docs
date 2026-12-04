@@ -39,7 +39,7 @@ Use the captions bubble for bulk fill or clear. Settings: [Titles and captions](
 
 Find it in the **Library** Show menu, Inspector → **Motion → Timeline**, or right-click empty **Library** space. If you set **Slide Transition** by hand, MemoryString asks before clearing those picks.
 
-![Library Show menu: Make Long story short, Shuffle Transitions, Reset Slide Durations](../.gitbook/assets/library-options-menu.png)
+![Library Show menu: Long Story Short, Keep Best Shots, Shuffle Transitions, Reset Slide Durations](../.gitbook/assets/library-options-menu.png)
 
 ![Motion → Timeline: Sort by Date Taken, Shuffle Slides, Shuffle Transitions, Reset Slide Durations](../.gitbook/assets/inspector-motion-timeline.png)
 

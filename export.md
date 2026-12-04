@@ -98,6 +98,10 @@ The footer shows projected size and duration. Click **Export**. Toolbar shows **
 
 You get an H.264 MP4. The `.memorystring` project stays editable. Preview with **Space** before export.
 
+**Where it saves.** In the Mac App Store version, the folder chip starts on a folder MemoryString is allowed to write to: the last folder you chose, or MemoryString's own **Exports** folder. If it cannot write to the folder shown, **Export** asks you to choose the folder first, before anything is rendered. If a finished movie cannot be moved into your folder at the very end, it is not thrown away: MemoryString keeps it in a safe folder, says where, and shows it in Finder.
+
+**Missing files.** If a photo or video in the show is missing, export stops before it starts and names the files. Relink them first. See [Relink missing photos and videos](library.md#relink-missing-photos-and-videos).
+
 ## Screensaver
 
 Check **Screensaver** when the file should loop on a Mac display, not for sharing with sound.
