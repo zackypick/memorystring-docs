@@ -106,7 +106,7 @@ No. MemoryString is free, with no account, no subscription and no sign-in.
 
 <summary>Is MemoryString free?</summary>
 
-Yes. MemoryString is free on the Mac App Store, with no subscription, no account and no ads. All current features are included.
+Yes. MemoryString is free, from the website or the Mac App Store, with no subscription, no account and no ads. All current features are included.
 
 </details>
 
@@ -202,11 +202,11 @@ If you have a whole trip and you do not want to pick the shots yourself, that is
 
 <details>
 
-<summary>Is there a download that isn't the App Store?</summary>
+<summary>Where do I download MemoryString?</summary>
 
-Yes. [Download MemoryString for Mac](https://github.com/zackypick/memorystring-downloads/releases/latest/download/MemoryString.dmg).
+[Download MemoryString for Mac](https://github.com/zackypick/memorystring-downloads/releases/latest/download/MemoryString.dmg). This website version updates itself from inside the app, so new versions and fixes reach you as soon as they are out.
 
-You can also get it on the [Mac App Store](https://www.codebyz.com/api/go/memory-string-app-store?from=gitbook-faq). You can rate the app there too. How updates work is in the next question.
+It is also on the [Mac App Store](https://www.codebyz.com/api/go/memory-string-app-store?from=gitbook-faq), where you can rate it too. App Store updates arrive after Apple's review. How updates work is in the next question.
 
 </details>
 
