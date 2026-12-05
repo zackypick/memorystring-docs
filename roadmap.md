@@ -1,16 +1,10 @@
 ---
-description: "What's next in MemoryString, and a headline for every version that has shipped."
+description: "A one-line headline for every version of MemoryString that has shipped."
 ---
 
 # What's new
 
-MemoryString is a free slideshow app for Mac. Here is what comes next, and a one-line headline for every version that has already shipped. Bug fixes for each release are on [Fixed](fixed.md).
-
-## Up next
-
-**1.2.9.1** More realistic effects, and a new multi-card perspective transition.
-
-**1.2.9.2** A lens pass: upgrades to the lens effects, in its own version.
+MemoryString is a free slideshow app for Mac. Here is a one-line headline for every version that has shipped. Bug fixes for each release are on [Fixed](fixed.md).
 
 ## Shipped
 
