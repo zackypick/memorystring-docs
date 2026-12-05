@@ -49,13 +49,15 @@ Clicking a **Look** chip also changes transitions. See [Looks](style/looks.md#th
 
 ## Drag to reorder
 
-**Library**: drag thumbnails in the grid. A group shows as one plate. Drop on the group’s first seat to **join** the group.
+**Library**: drag thumbnails in the grid. A group shows as one plate. A space opens where the photo will land, in the grid and on the **Timeline**, and it opens the same way when you drag between **Takes** and **Outtakes**. When you let go, the photo flies into the space. Press **Esc**, or let go outside the window, and it flies back to where it came from. Drop on the group’s first seat to **join** the group.
+
+<!-- SCREENSHOT NEEDED: A short looping GIF of one drag in the Library with the new space opening where the photo will land, then the photo flying in. Replaces .gitbook/assets/library-drag-singles-groups.gif and timeline-drag-singles-groups.gif, which show the old gap. Use the our-memories demo. -->
 
 **Timeline** photo lane. Drag clips. The strip auto-scrolls near the edges. Hover a cell to peek; move off the strip and that moment stays on the preview.
 
 Drag from the **Library** to the **Timeline**:
 
-- Drop in a **gap**: insert or move
+- Drop in the **space that opens**: insert or move
 - Drop on a **single** slide or **group seat** until **Replace**
 - Drop on the **opening card** tile: sets the opening background
 
@@ -76,7 +78,7 @@ Right-click a grouped photo for **that seat**. **Entire group ▸** holds action
 Click a group again on a **member** (Library) or a **thumb** on the **Timeline** cell to select one seat. Drag that seat alone.
 
 - Drop on another **seat** in the same group to swap
-- Drop in a **gap** to pull the photo out of the group
+- Drop in a **space between slides** to pull the photo out of the group
 - After seat changes, the strip may show **Preparing preview…** while the group rebuilds
 
 The group **badge** on a **Library** thumb selects the whole window again.
@@ -87,4 +89,6 @@ The group **badge** on a **Library** thumb selects the whole window again.
 
 **Keep Best Shots** and **Auto Trim** are under the **Library** Show menu. **Auto Trim** is also on a video’s right-click menu. Keep Best extras go to [Outtakes](library.md#outtakes). See [Auto detection](auto-detection.md#auto-trim).
 
-Right-click a Take → **Move to Outtakes**. Right-click an Outtake → **Move to Takes**. Drag between panes does the same.
+Right-click a Take → **Move to Outtakes**. Right-click an Outtake → **Move to Takes**. Drag between panes does the same. A move between panes shows a notice in the middle of the preview with **Undo**. See [Undo notice](library.md#undo-notice).
+
+The notice also shows after **Remove from Project**, sort, shuffles (**Shuffle**, **Shuffle Transitions**), **Auto Caption**, **Reset Style to Defaults** and **Keep Best Shots**. **Undo** on the notice does the same as **⌘Z**.

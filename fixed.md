@@ -6,8 +6,19 @@ description: "What we fixed, by version."
 
 New features for each version are on [What's new](roadmap.md).
 
-## Version 1.2.11
+## Version 1.3.0
 
+* **Long Story Short** now has its own **Energy** card, shows the length as one big time such as **~6 min**, and offers **30 sec**, **45 sec** and **~1½ min** stops for short shows.
+* The **Long Story Short** sheet keeps the same height while you move **Length** or **Energy**, and the time under **Skip** and **Only** counts the photos you picked.
+* Dragging in the **Library** and **Timeline** works the same way everywhere: a space opens where the photo will land, it flies into place, and **Esc** sends it back.
+* Moving photos between **Takes** and **Outtakes**, **Remove from Project**, sorting, shuffling, **Auto Caption**, **Reset Style to Defaults** and **Keep Best Shots** show a notice with **Undo** in the middle of the preview.
+* **Outtakes** has a sort menu, and **Takes** and **Outtakes** share one header. Dragging near the top or bottom of either pane scrolls it.
+* Dragging a photo from the **Timeline** into **Outtakes** no longer flickers or leaves a ghost under the window.
+* **Library** and **Timeline** tiles sit closer together, and a selected tile is outlined inside its own edge.
+* Dragging the focus ring no longer blanks the photo's backdrop, and the backdrop moves together with the photo.
+* The focus ring always changes the photo that is under it, even while two photos overlap in a transition.
+* A slider's gold fill no longer breaks into dashes while you drag it.
+* The photo on stage turns sharp when you stop hovering over it, without a click.
 * **Long Story Short** no longer puts the same photo in the show twice when the project holds two copies of it.
 * **Long Story Short** keeps a photo that only has a file date next to the photos taken that day, instead of in the middle of another day.
 * A **Long Story Short** show no longer opens or closes on a multi-photo group.
@@ -25,7 +36,7 @@ New features for each version are on [What's new](roadmap.md).
 * On the **Timeline**, a whole selected group and one selected seat no longer look alike.
 * Look names such as **Golden Hour** no longer shrink to fit their chip. The Inspector starts wider, and **Library** thumbnails start one size smaller.
 
-On the Mac App Store, 1.2.11 replaces 1.2.10 and includes all of its fixes below.
+On the Mac App Store, 1.3.0 replaces 1.2.10 and includes all of its fixes below.
 
 ## Version 1.2.10
 

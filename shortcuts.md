@@ -27,6 +27,7 @@ The red close button also quits. Untitled work with content asks **Save** / **Do
 | Key | Action |
 | --- | --- |
 | **⌘Z** / **⇧⌘Z** | Undo / Redo (**⌘Y** also Redo when not typing) |
+| **⌃⌘←** / **⌃⌘→** | Move the selected slide earlier / later in the show |
 | **⌘V** / **⌘C** | Paste / copy media (plain text while a caption or title field is focused) |
 | **⌘⌫** | Delete selected media or music |
 | **⌘D** | Set Duration… (on a group: the whole group's length) |

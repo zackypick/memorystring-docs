@@ -10,6 +10,10 @@ Photos and videos for your movie appear in the **Library** on the left. Music is
 
 When the **Library** has items, the header has **calendar** (sort / shuffle), **captions** bubble, the stacked-slides **Show** menu, and **+**. When empty, only **Show** and **+** appear.
 
+Cards sit close together, with one thin 2 pt gap between them. A selected card is outlined in blue inside its own edge, so the outline never covers its neighbours. A multi-photo group keeps a thin rim around its photos.
+
+<!-- SCREENSHOT NEEDED: The Library grid with the new tighter 2 pt spacing: a few cards selected (blue outline drawn inside the tile) and one multi-photo group with its rim. Use the our-memories demo. Replaces .gitbook/assets/library-photos.png, which shows the old wider gaps. -->
+
 Drag the right **divider** to resize. It snaps to whole columns. **View → Toggle Sidebar** (**⌃⌘S**) hides the sidebar. **⌘+** / **⌘-** / **⌘0** change UI text size for **Library** cards (same as **Timeline** strip height).
 
 ## Import
@@ -28,7 +32,7 @@ A clip whose original is gone shows a warning triangle. When you open a show wit
 
 Export checks for missing files before it starts and tells you which ones to relink, instead of rendering blank slides.
 
-<!-- SNAPSHOT NEEDED: The "N items are missing · Relink…" card at the top of the preview. Import assets/demo/our-memories from a copy of the folder, save the show, close it, rename or move one or two photos in that copy, then reopen the show. -->
+<!-- SCREENSHOT NEEDED: The "N items are missing · Relink…" card at the top of the preview. Import assets/demo/our-memories from a copy of the folder, save the show, close it, rename or move one or two photos in that copy, then reopen the show. -->
 
 **Photos.app** media is **copied** into MemoryString's own storage on your Mac, because Photos does not let apps link to its files. Pasted images with no file are copied the same way.
 
@@ -124,13 +128,25 @@ First import into a new show (opening title **Memories**) can set project name a
 
 ![Outtakes bin with three photos](../.gitbook/assets/library-outtakes.png)
 
-Header shows count when not empty. **Outtakes** holds shots in the project but not on the show, from **Keep Best**, [Long Story Short](long-story-short.md), or **Move to Outtakes**. On a group, **Move to Outtakes** moves one seat; **Entire group ▸** moves all. Empty: **Nothing discarded.**
+<!-- SCREENSHOT NEEDED: The Takes and Outtakes panes with their new matching headers (title and count on the left, icons on the right) and the new Outtakes sort menu open, showing Oldest First (Story Order), Newest First and Import Order with a tick. Use the our-memories demo with a few photos in Outtakes. Replaces .gitbook/assets/library-outtakes.png. -->
 
-Click selects; preview stays on the current slide. Drag up to return to the show, or drag straight onto the **Timeline** to put it at a spot in the show. A slide dragged from the **Timeline** down into **Outtakes** leaves the show the same way; the **Outtakes** pane lights up when the pointer is over it. Groups move as one block. Each move is one **⌘Z**. That photo’s focus is found on the way back, so a face does not stay in the middle of the frame. A large drop does not freeze the window. Drop on the opening card sets its background. Right-click **Peek**, **Move to Takes**, or **Remove from Project**. Calendar sort sorts **Outtakes** too. **Shuffle** is show-only.
+Both panes have the same header: the name and a count on the left (for example **Outtakes 12**), icons on the right. **Outtakes** holds shots in the project but not on the show, from **Keep Best**, [Long Story Short](long-story-short.md), or **Move to Outtakes**. On a group, **Move to Outtakes** moves one seat; **Entire group ▸** moves all. Empty: **Nothing discarded.**
+
+Click selects; preview stays on the current slide. Drag up to return to the show, or drag straight onto the **Timeline** to put it at a spot in the show. A slide dragged from the **Timeline** down into **Outtakes** leaves the show the same way. As you drag, a space opens in the pane where the photo will land, and a small label says what will happen, for example **Drop to move to Outtakes** or **Drop to add to your show** (with a number when you drag several). Let go and the photo flies into its place. Groups move as one block. Each move is one **⌘Z**, and a notice appears with **Undo** (see [Undo notice](#undo-notice)). That photo’s focus is found on the way back, so a face does not stay in the middle of the frame. A large drop does not freeze the window. Drop on the opening card sets its background. Right-click **Peek**, **Move to Takes**, or **Remove from Project**. Calendar sort sorts **Outtakes** too. **Shuffle** is show-only.
+
+**Sort Outtakes:** the **Outtakes** header has its own sort menu with **Oldest First (Story Order)**, **Newest First** and **Import Order**. It only changes how the bin is laid out. It never changes your show. The choice is saved with the project. When the bin is sorted by date, a photo you drop in lands at its date place. Without a choice, **Outtakes** keeps its usual order.
 
 **Peek** inspects a parked shot over the preview without putting it in the show or moving the playhead. Double-click an Outtake, or right-click → **Peek**. Click other Outtakes to switch. Leave with **Close** (bottom-right), **Esc**, **Play**, or a Take click. Space on a peeked video plays that clip only.
 
 ![Outtake menu: Peek, Move to Takes, Remove from Project](../.gitbook/assets/library-outtakes-menu.png)
+
+## Undo notice
+
+When you move photos between **Takes** and **Outtakes**, a small notice appears in the middle of the preview, for example **Moved to Outtakes** or **Moved 4 photos to Outtakes**, with an **Undo** button. A thin line along its edge counts down about 4½ seconds, then the notice fades away. Hover over it and the countdown waits. **Undo** puts back exactly what that move changed, the same as **⌘Z**.
+
+The same notice shows after **Remove from Project**, sorting and shuffling, **Auto Caption**, **Reset Style to Defaults** and **Keep Best Shots** from the **Library** Show menu.
+
+<!-- SCREENSHOT NEEDED: The Undo notice centred on the preview after dragging two photos into Outtakes: dark oak card, "Moved 2 photos to Outtakes", the Undo button and the countdown line along the edge. Use the our-memories demo. -->
 
 ## Sort (calendar)
 
@@ -169,7 +185,9 @@ The stacked-slides icon (not ⋯) opens **Show**.
 
 ## Reorder and replace
 
-Drag thumbs. Drop on a group’s **first seat** to **join**. On **Timeline**: gap = insert; slide or group seat = **Replace**; opening card = background.
+Drag thumbs. A space opens in the grid where the photo will land. Drop on a group’s **first seat** to **join**. On **Timeline**: a space opens between slides = insert; slide or group seat = **Replace**; opening card = background.
+
+To move without the mouse, use **Move Earlier** (**⌃⌘←**) and **Move Later** (**⌃⌘→**). VoiceOver offers **Move to Outtakes**, **Move to Takes**, **Move Earlier** and **Move Later** on each card.
 
 Whole groups move together until you select one seat. See [Organizing](organizing.md#drag-to-reorder).
 

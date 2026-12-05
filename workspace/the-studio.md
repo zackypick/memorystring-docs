@@ -82,7 +82,7 @@ The Inspector toggle (**⌥⌘I**) slides the column open and closed.
 
 To make the Inspector wider or narrower, drag its left edge. The pointer turns into a resize arrow over the edge. It stops where the Look swatches still fit four to a row, and before it crowds the preview. MemoryString remembers the width the next time you open it. Double-click the edge to go back to the default width.
 
-<!-- SNAPSHOT NEEDED: The Inspector's left edge with the resize pointer and hover line showing, Style tab open, our-memories demo show on the preview. -->
+<!-- SCREENSHOT NEEDED: The Inspector's left edge with the resize pointer and hover line showing, Style tab open, our-memories demo show on the preview. -->
 
 More: [Essential and Studio](essential-studio.md).
 

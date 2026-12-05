@@ -16,7 +16,7 @@ MemoryString is a free slideshow app for Mac. Here is what comes next, and a one
 
 Newest first.
 
-**1.2.11** The new Long Story Short: ask for more people, places, pets, food or celebrations, put your favorites first, pick photos by place, person or what is in them, keep your edits when you run it again, and no more 30-minute limit. Keep Best also sets aside blurry and unusable photos, and the Polaroid Look is now called Instant.
+**1.3.0** The new Long Story Short: pick a length and an Energy, ask for more of what you love, put your favorites first, pick photos by place, person or what is in them, and keep your edits when you run it again. One drag-and-drop for the Library and Timeline, with a space that opens where a photo will land, a notice with Undo, Outtakes sorting, tighter tiles, and a focus ring that always edits the photo under it. Keep Best also sets aside blurry and unusable photos, and the Polaroid Look is now called Instant.
 
 **1.2.10** No more freezes when opening, saving or adding a folder, and no more crash when dragging a slider.
 

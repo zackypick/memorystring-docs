@@ -8,7 +8,7 @@ A **Look** sets the whole movie style from one chip in Inspector → **Style**: 
 
 ![Style tab: Look chips, Energy, Photo Size, and Stage](../.gitbook/assets/inspector-style.png)
 
-<!-- SNAPSHOT NEEDED: Inspector → Style with the eight Look chips, where the old Polaroid chip now reads "Instant", at the new wider default Inspector width. Our-memories demo show on the preview. Replaces .gitbook/assets/inspector-looks.png and .gitbook/assets/inspector-style.png, which still show "Polaroid". -->
+<!-- SCREENSHOT NEEDED: Inspector → Style with the eight Look chips, where the old Polaroid chip now reads "Instant", at the new wider default Inspector width. Our-memories demo show on the preview. Replaces .gitbook/assets/inspector-looks.png and .gitbook/assets/inspector-style.png, which still show "Polaroid". -->
 
 ![Eight Look chips](../.gitbook/assets/inspector-looks.png)
 

@@ -47,11 +47,15 @@ Dragging the playhead shows a blue time chip. **←** / **→** nudge (~0.1s); *
 
 ## Reorder and trim
 
-Drag clips on the photo lane. From **Library**: gap = insert/move; drop on slide or group seat = **Replace**; the opening-card tile sets its background. Music reorders on the **Audioline**.
+Drag clips on the photo lane. A space opens where the clip will land, as wide as the clip you carry. From **Library**: space = insert/move; drop on slide or group seat = **Replace**; the opening-card tile sets its background. Music reorders on the **Audioline**.
 
-You can also drag between the **Timeline** and the two halves of the **Library**. Drag a photo from **Takes** or **Outtakes** onto the strip to move it there; an outtake dropped on the strip goes back into the show. Drag a slide from the strip down into **Outtakes** to take it out of the show; the **Outtakes** pane lights up when the pointer is over it. A whole group moves as one block. A group that is already full refuses with a little shake. Each drag is one **⌘Z**.
+You can also drag between the **Timeline** and the two halves of the **Library**. Drag a photo from **Takes** or **Outtakes** onto the strip to move it there; an outtake dropped on the strip goes back into the show. Drag a slide from the strip down into **Outtakes** to take it out of the show; a space opens in **Outtakes** and a small label says **Drop to move to Outtakes**. A whole group moves as one block. A group that is already full refuses with a little shake. Each drag is one **⌘Z**, and a notice with **Undo** appears in the middle of the preview. See [Undo notice](library.md#undo-notice).
 
-<!-- SNAPSHOT NEEDED: A slide being dragged from the Timeline down into the Outtakes pane, with the Outtakes pane lit up. Use the our-memories demo show. A short looping GIF would show it best. -->
+To move a slide without the mouse, use **Move Earlier** (**⌃⌘←**) and **Move Later** (**⌃⌘→**). The playhead is a champagne line with a white centre, so it never looks like the blue outline of a selected slide.
+
+<!-- SCREENSHOT NEEDED: A slide being dragged from the Timeline down into the Outtakes pane, with the new space open in Outtakes and the "Drop to move to Outtakes" label. Use the our-memories demo show. A short looping GIF would show it best. -->
+
+<!-- SCREENSHOT NEEDED: The Timeline with the tighter 2 pt spacing, one selected slide (blue outline inside the tile) and the champagne playhead. Replaces .gitbook/assets/timeline-full.png. -->
 
 First click on a group selects the whole window. Second click on a thumb selects one seat. The two look different: the whole group gets a ring around the cell, and a single seat is highlighted on its own. See [Organizing](organizing.md#in-group-photos-and-videos).
 

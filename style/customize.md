@@ -14,7 +14,7 @@ Click a section title to open it. Titles are indented. Opening one closes the ot
 
 Even if several lens boxes are checked, each photo plays **at most one** pooled lens effect. Click the same **Look** again for a new random pick (except **Clean**). See [Looks](looks.md#the-eight-chips).
 
-**Reset Style to Defaults** restores this tab. **⌘Z** undoes. Photos, music, order, and trims stay.
+**Reset Style to Defaults** restores this tab. **⌘Z** undoes, or press **Undo** on the notice that appears in the middle of the preview. Photos, music, order, and trims stay.
 
 ## Plate
 
@@ -41,7 +41,7 @@ Effects around the plate.
 
 Backdrop is a blurred enlarged photo behind the card. It covers the stage and is never mirrored. When a face would sit behind the card, the wash zooms in so that face sits in the open side. A wide photo zooms until the face clears the card. A tall frame seats the person in the open blur above or below the card. The crop stops before it cuts a head off the top. On a tall photo of people in a place, the blur keeps the place: a small pair sits to one side, and one small face stays in that cover instead of filling the stage with shirts. A full-body portrait seats the person beside the card so the scene stays in the blur. On a group photo, the gray shows people, not the empty room: a two-shot parks the marked person on their own side, and a wide row keeps the end people beside the card when it can. Groups crossfade washes every few cards. An older show that saved **Offset** opens **Centered**.
 
-Pinch, or hold **Command** and scroll, to zoom the blur from half the automatic crop to 2.5×. A plain scroll still moves the playhead. The pointer turns into a grab hand over the focus circle. Drag the circle to aim the blur. The same zoom works on the opening card. **Long Story Short** treats a hand zoom on the blur like a hand-placed focus: with **Keep my edits → Focus** checked, a photo that stays in the show keeps both, and with it unchecked both are cleared. See [Keep my edits](../long-story-short.md#keep-my-edits). Look, captions, music, and titles stay.
+Pinch, or hold **Command** and scroll, to zoom the blur from half the automatic crop to 2.5×. A plain scroll still moves the playhead. The pointer turns into a grab hand over the focus circle. Drag the circle to aim the blur. The backdrop stays on screen while you drag and moves with the photo. The ring edits the photo under it. The same zoom works on the opening card. **Long Story Short** treats a hand zoom on the blur like a hand-placed focus: with **Keep my edits → Focus** checked, a photo that stays in the show keeps both, and with it unchecked both are cleared. See [Keep my edits](../long-story-short.md#keep-my-edits). Look, captions, music, and titles stay.
 
 | Backdrop | What it does |
 | --- | --- |

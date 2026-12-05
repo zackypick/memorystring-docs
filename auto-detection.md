@@ -28,7 +28,7 @@ Keep Best also sets aside photos that are not worth showing: blurry shots, frame
 
 **The dialog** is titled **Keep best shots?** and says what it found, for example **We found 3 similar groups (5 extra shots) and 4 blurry or unusable photos. Keep the best only? You can undo with ⌘Z.** A part with nothing in it is left out. Default button: **Keep Best**. **Keep All** leaves every photo.
 
-<!-- SNAPSHOT NEEDED: The Keep best shots? dialog with the new sentence ("We found N similar groups (N extra shots) and N blurry or unusable photos…"). Import assets/demo/our-memories into a new project; the demo has similar shots. Replaces .gitbook/assets/keep-best-import-prompt.png, which shows the old "The show will have X out of Y shots" wording. -->
+<!-- SCREENSHOT NEEDED: The Keep best shots? dialog with the new sentence ("We found N similar groups (N extra shots) and N blurry or unusable photos…"). Import assets/demo/our-memories into a new project; the demo has similar shots. Replaces .gitbook/assets/keep-best-import-prompt.png, which shows the old "The show will have X out of Y shots" wording. -->
 
 ![Keep Best import prompt: Keep All or Keep Best](../.gitbook/assets/keep-best-import-prompt.png)
 
