@@ -19,7 +19,7 @@ MemoryString is a free slideshow app for Mac that turns your photos and videos i
 
 <summary>How do I turn thousands of trip photos into a short movie on my Mac?</summary>
 
-Open MemoryString, pick an album from Photos or a folder on your Mac, and use Long story short. It goes through hundreds or thousands of photos and videos, keeps the best shots, drops duplicates and near-duplicates, and trims long clips down to a short highlight. Then add music and a Look, caption your photos in one click, and export the movie.
+Open MemoryString, pick an album from Photos or a folder on your Mac, and use Long Story Short. It goes through hundreds or thousands of photos and videos, keeps the best shots, drops duplicates and near-duplicates, and trims long clips down to a short highlight. Then add music and a Look, caption your photos in one click, and export the movie.
 
 </details>
 
@@ -66,7 +66,7 @@ See [Titles and captions](../intro-captions.md#auto-caption).
 
 <summary>What can MemoryString do in one click?</summary>
 
-Long story short builds a movie of the length you pick from your best shots. One Look styles the whole show. Keep Best Shots keeps the strongest photo from each similar burst. Auto Trim keeps about four seconds from a long clip. Pick New Music or Surprise me adds a soundtrack, and tracks are auto-leveled so they sit at a similar loudness. Photos and videos land upright, and motion frames faces and subjects on its own. Fit Show to Music makes the song cover the whole film.
+Long Story Short builds a movie of the length you pick from your best shots, with more of the people, places, pets, food or celebrations you ask for. One Look styles the whole show. Keep Best Shots keeps the strongest photo from each similar burst and sets aside blurry or unusable ones. Auto Trim keeps about four seconds from a long clip. Pick New Music or Surprise me adds a soundtrack, and tracks are auto-leveled so they sit at a similar loudness. Photos and videos land upright, and motion frames faces and subjects on its own. Fit Show to Music makes the song cover the whole film.
 
 </details>
 
@@ -196,7 +196,7 @@ There is no fixed limit. Very large imports work, and very long shows can feel h
 
 Most people find a show over about 10 minutes long to sit through, so a shorter cut usually works better.
 
-If you have a whole trip and you do not want to pick the shots yourself, that is what [Long story short](../long-story-short.md) is for. It builds a watchable movie from the best of the pile, limited by how much the photos can fill, and leaves the rest in Outtakes. When an import would put more than 150 photos and videos on the show, MemoryString offers it first.
+If you have a whole trip and you do not want to pick the shots yourself, that is what [Long Story Short](../long-story-short.md) is for. It builds a watchable movie from the best of the pile, limited by how much the photos can fill, and leaves the rest in Outtakes. When an import would put more than 150 photos and videos on the show, MemoryString offers it first.
 
 </details>
 
