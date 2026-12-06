@@ -60,7 +60,7 @@ Videos show a play badge and duration. Multi-select shows a count.
 ![Keep Best import prompt: Keep All or Keep Best](../.gitbook/assets/keep-best-import-prompt.png)
 
 {% hint style="info" %}
-An import that would put more than **150** photos and videos on the show asks first: **Long story short**, **Import all**, or **Cancel**. See [Long Story Short](long-story-short.md#large-imports).
+An import that would put more than **150** photos and videos on the show asks first: **Long Story Short**, **Import all**, or **Cancel**. See [Long Story Short](long-story-short.md#large-imports).
 {% endhint %}
 
 ## Import from Photos

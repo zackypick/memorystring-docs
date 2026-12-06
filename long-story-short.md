@@ -12,7 +12,7 @@ description: "Long Story Short turns a big pile of photos and videos into a shar
 - **Library** Show menu → **Long Story Short…** (it sits above **Keep Best Shots…**)
 - After a big import, when MemoryString asks **That would make a N-photo show** (see [Large imports](#large-imports))
 
-<!-- SCREENSHOT NEEDED: Library Show menu (stacked-slides icon at the top of the Library) open, showing "Long Story Short…" then "Keep Best Shots…", a separator, then Shuffle Transitions and Reset Slide Durations. Import assets/demo/our-memories first so the item is shown. Replaces .gitbook/assets/library-options-menu.png, which still says "Make Long story short". -->
+<!-- SCREENSHOT NEEDED: Library Show menu (stacked-slides icon at the top of the Library) open, showing "Long Story Short…" then "Keep Best Shots…", a separator, then Shuffle Transitions and Reset Slide Durations. Import assets/demo/our-memories first so the item is shown. Replaces .gitbook/assets/library-options-menu.png, which still says "Make Long Story Short". -->
 
 ![Library Show menu: Long Story Short at the top](../.gitbook/assets/library-options-menu.png)
 
@@ -178,9 +178,9 @@ When an import would put more than **150** photos and videos on the show, Memory
 
 <!-- SCREENSHOT NEEDED: The large-import prompt "That would make a N-photo show" with the new body text. Needs more than 150 items: import assets/demo/our-memories into a new project several times (or duplicate the folder) until the total passes 150. Replaces .gitbook/assets/long-story-short-large-import.png. -->
 
-![That would make a 2359-photo show: Long story short, Import all, Cancel](../.gitbook/assets/long-story-short-large-import.png)
+![That would make a 2359-photo show: Long Story Short, Import all, Cancel](../.gitbook/assets/long-story-short-large-import.png)
 
-- **Long story short**: opens the sheet to pick the best ones for a shareable movie
+- **Long Story Short**: opens the sheet to pick the best ones for a shareable movie
 - **Import all**: put everything on the show
 - **Cancel**: import nothing
 

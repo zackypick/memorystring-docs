@@ -53,7 +53,7 @@ On the Mac App Store, 1.2.10 replaces 1.2.9 and includes all of its fixes below.
 * Switching between light and dark mode no longer hangs the app.
 * A small photo no longer keeps the app busy forever.
 * Fixed a crash at launch on macOS 14.
-* Long story short no longer freezes on Macs with few processor cores.
+* Long Story Short no longer freezes on Macs with few processor cores.
 
 ## Version 1.2.8
 
@@ -110,7 +110,7 @@ On the Mac App Store, 1.2.10 replaces 1.2.9 and includes all of its fixes below.
 
 ## Version 1.2.5
 
-* **Long story short** keeps the same longest length after **Fit Show to Music**, unless you moved the Energy slider yourself.
+* **Long Story Short** keeps the same longest length after **Fit Show to Music**, unless you moved the Energy slider yourself.
 * Changing Look updates the card border while you scrub. The old frame does not stay on the photo.
 * On an empty project, Escape closes the **Add photos & videos** menu.
 
@@ -121,12 +121,12 @@ Since the **1.2.2** App Store build (no separate 1.2.3 release).
 * Import from Photos: album and people cover thumbnails no longer stall on first load in large Photos libraries.
 * Importing several hundred assets at once no longer spikes memory use.
 * Clicking the spot Auto already chose for focus keeps the same background blur, and no longer makes the background jump.
-* Adding media waits until an import, **Long story short**, or opening a show has finished, so nothing gets lost.
+* Adding media waits until an import, **Long Story Short**, or opening a show has finished, so nothing gets lost.
 * Checking a lens box when none were checked keeps that effect on the slide. **How often** stays off until **Randomize Selected** or **Refract Bubbles** is on.
 * On a light opening card, **Anamorphic Streaks** draws a colored line behind the title words.
 * Someone lying down is left as shot. Auto-straighten no longer stands them up and tips the room.
 * After you rotate a photo, the blurred backdrop turns the same way as the card.
-* After **Long story short** finishes, its progress message clears from the preview and the status bar.
+* After **Long Story Short** finishes, its progress message clears from the preview and the status bar.
 * While Export or Warm Now has edits paused, clicking the preview no longer moves the focus spot.
 * Paste no longer leaves the loading screen stuck. Dragging from Photos.app no longer stops partway.
 * Adding photos to a show that already has photos no longer covers the whole preview while they load.
@@ -138,7 +138,7 @@ Since the **1.2.2** App Store build (no separate 1.2.3 release).
 
 ## Version 1.2.2
 
-* A big **Long story short** import no longer gets stuck partway through.
+* A big **Long Story Short** import no longer gets stuck partway through.
 
 ## Version 1.2.0
 
@@ -158,7 +158,7 @@ Since the **1.1.2** App Store build.
 * Importing the same photos again does not double the count.
 * Play fades the last group's backdrop into the end card.
 
-## Version 1.1: Long story short
+## Version 1.1: Long Story Short
 
 * Set Duration on a group is no longer capped by a video seat inside it.
 * Ungrouped photos play their own length instead of keeping the old group length.

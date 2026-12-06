@@ -69,7 +69,7 @@ A shorter overview is [MemoryString in 40 seconds](https://youtu.be/xjduu2NUKkY)
 
 > ![4.3 out of 5 stars](.gitbook/assets/rating-4-3-of-5-yellow-v2.png) **4.3 out of 5**
 >
-> **"Long story short alone is worth the download."**
+> **"Long Story Short alone is worth the download."**
 >
 > *"Free, on-device, and it does the curating that people actually fail at."*
 >

@@ -59,7 +59,7 @@ Final Cut Pro is Apple's professional video editor for serious hobbyists and pro
 
 ## CapCut targets short social videos
 
-CapCut is ByteDance's free editor with paid Pro features, built for social creators making short vertical videos. Available on phones, desktop, and web. Template driven and cloud tied. MemoryString wins on local-first privacy and long photo stories with [Long story short](../long-story-short.md) handling trips up to 30 minutes.
+CapCut is ByteDance's free editor with paid Pro features, built for social creators making short vertical videos. Available on phones, desktop, and web. Template driven and cloud tied. MemoryString wins on local-first privacy and long photo stories with [Long Story Short](../long-story-short.md) handling trips up to 30 minutes.
 
 ## Apple Photos Memories is effortless but limited
 
