@@ -27,6 +27,7 @@ The red close button also quits. Untitled work with content asks **Save** / **Do
 | Key | Action |
 | --- | --- |
 | **⌘Z** / **⇧⌘Z** | Undo / Redo (**⌘Y** also Redo when not typing) |
+| **⌃⌘←** / **⌃⌘→** | Move the selected slide earlier / later in the show |
 | **⌘V** / **⌘C** | Paste / copy media (plain text while a caption or title field is focused) |
 | **⌘⌫** | Delete selected media or music |
 | **⌘D** | Set Duration… (on a group: the whole group's length) |
@@ -36,7 +37,7 @@ The red close button also quits. Untitled work with content asks **Save** / **Do
 | **⌘]** / **⌘[** | Rotate Clockwise / Rotate Counter Clockwise |
 | **⇧⌘]** / **⇧⌘[** | Flip Horizontal / Flip Vertical |
 
-**Edit → Auto Caption Untitled Slides** and **Edit → Sort by Date Taken** (Oldest First / Newest First / Import Order, no Shuffle) are in the menu. **Library** calendar and empty-Library right-click add **Shuffle**. The **Library** Show menu (stacked-slides icon) has **Make Long story short**, **Keep Best Shots…**, **Auto Trim Videos…**, **Mute Noisy Videos**, **Mute All Videos**, **Unmute All Videos**, **Fit Show to Music**, and **Extend to Fill**. Right-click a video for **Auto Trim**. Undo with **⌘Z**. See [Auto detection](auto-detection.md#auto-trim).
+**Edit → Auto Caption Untitled Slides** and **Edit → Sort by Date Taken** (Oldest First / Newest First / Import Order, no Shuffle) are in the menu. **Library** calendar and empty-Library right-click add **Shuffle**. The **Library** Show menu (stacked-slides icon) has **Long Story Short…**, **Keep Best Shots…**, **Auto Trim Videos…**, **Mute Noisy Videos**, **Mute All Videos**, **Unmute All Videos**, **Fit Show to Music**, and **Extend to Fill**. Right-click a video for **Auto Trim**. Undo with **⌘Z**. See [Auto detection](auto-detection.md#auto-trim).
 
 ## View
 

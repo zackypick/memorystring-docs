@@ -4,7 +4,15 @@ description: "Things we’re working on. Updated with each release."
 
 # Known Issues
 
-As of **1.2.10**: no open issues listed.
+As of **1.3.0**: no open issues listed.
+
+Fixed in **1.3.0**:
+
+* Library drag to reorder could drop photos in the wrong place or split a full group.
+* Dragging the focus ring could blank the photo's backdrop, and it could change the wrong photo while two photos overlapped.
+* Relink could fail to fix a missing photo, or not update the preview.
+* In the Mac App Store version, export could fail at the very end when saving next to the show.
+* Dragging many photos from Photos could freeze the window for a moment.
 
 Fixed in **1.2.10**:
 
@@ -17,7 +25,7 @@ Fixed in **1.2.9**:
 * Long shows: the preview could use many gigabytes of memory.
 * Switching between light and dark mode could hang the app.
 * Launch on macOS 14 could crash.
-* Long story short could freeze on Macs with few processor cores.
+* Long Story Short could freeze on Macs with few processor cores.
 
 Fixed in **1.2.8**:
 

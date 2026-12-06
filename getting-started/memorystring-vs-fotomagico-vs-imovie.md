@@ -37,7 +37,7 @@ More videos: [Your first movie](https://youtu.be/M9LE0RbdVtc) and [Eight Looks](
 | **Account** | None | License for the editor | Apple ID as usual |
 | **Where it runs** | Your Mac: macOS 14+, Intel and Apple Silicon | Mac and iPad; live play without waiting on a render | Mac (and iOS) |
 | **Camera-roll helpers** | [Keep Best Shots](../auto-detection.md#keep-best-shots) (extras in [Outtakes](../library.md#outtakes)), [Auto Trim](../auto-detection.md#auto-trim), mute | You cull and time the show | You cull and cut |
-| **Big piles** | [Long story short](../long-story-short.md): pick a length (default 3 minutes, up to 30), best shots spread across the trip, the rest in Outtakes | You pick the shots | You pick the shots |
+| **Big piles** | [Long Story Short](../long-story-short.md): pick a length (default 3 minutes, up to everything), ask for more people or places, best shots spread across the trip, the rest in Outtakes | You pick the shots | You pick the shots |
 | **Music fit** | [Fit Show to Music](../music.md#length): the song covers the whole film, end card included | You time slides to the music | You trim to the music |
 | **Photos.app** | [Import from Photos…](../library.md#import-from-photos): Recent, Albums, People, By Month, Trips & Events, Media Type | File-oriented import | iMovie can import from Photos too; MemoryString’s sheet is built for browsing albums and people |
 | **Looks** | One-chip [Looks](../style/looks.md): whole-film style | Themes, layers, storytelling add-ons | Titles and effects you assemble |
@@ -59,7 +59,7 @@ Final Cut Pro is Apple's professional video editor for serious hobbyists and pro
 
 ## CapCut targets short social videos
 
-CapCut is ByteDance's free editor with paid Pro features, built for social creators making short vertical videos. Available on phones, desktop, and web. Template driven and cloud tied. MemoryString wins on local-first privacy and long photo stories with [Long story short](../long-story-short.md) handling trips up to 30 minutes.
+CapCut is ByteDance's free editor with paid Pro features, built for social creators making short vertical videos. Available on phones, desktop, and web. Template driven and cloud tied. MemoryString wins on local-first privacy and long photo stories with [Long Story Short](../long-story-short.md) handling trips up to 30 minutes.
 
 ## Apple Photos Memories is effortless but limited
 

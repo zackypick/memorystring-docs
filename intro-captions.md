@@ -154,4 +154,4 @@ Changes apply to automatic captions. Captions you typed or edited stay as they a
 - **Style** → Captions
 - Inspector **Generate**
 
-**Auto Caption All Slides…** overwrites after confirmation. **Clear All Captions…** removes all caption text.
+**Auto Caption All Slides…** overwrites after confirmation. A notice with **Undo** appears when it is done. **Clear All Captions…** removes all caption text.

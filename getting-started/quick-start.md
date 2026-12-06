@@ -53,7 +53,7 @@ While MemoryString imports or opens a show, adding more media waits until it fin
 
 Other types are skipped.
 
-Got a whole trip? Use [Long story short](../long-story-short.md) (**File → Long story short**). Pick a length and it builds the movie from your best shots. An import that would put more than **150** photos and videos on the show offers it first.
+Got a whole trip? Use [Long Story Short](../long-story-short.md) (**File → Long Story Short…**). Pick a length and it builds the movie from your best shots. You can ask for more people or places, put your favorites first, or skip what you do not want. An import that would put more than **150** photos and videos on the show offers it first.
 
 After import, **Keep Best Shots** may appear when similar photo groups are found. Extras move to **Outtakes**, where you can double-click one to **Peek** at it. Videos are **not** auto-trimmed on import. Right-click a clip → **Auto Trim**, or use the **Library** Show menu. Sideways photos and videos are already upright. See [Auto Trim](../auto-detection.md#auto-trim) and [Orientation](../auto-detection.md#orientation). Watch [Keep Best: the best shot from every burst](https://youtu.be/-m5ZBxgk9OI).
 

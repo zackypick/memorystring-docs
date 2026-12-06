@@ -6,6 +6,38 @@ description: "What we fixed, by version."
 
 New features for each version are on [What's new](roadmap.md).
 
+## Version 1.3.0
+
+* **Long Story Short** now has its own **Energy** card, shows the length as one big time such as **~6 min**, and offers **30 sec**, **45 sec** and **~1½ min** stops for short shows.
+* The **Long Story Short** sheet keeps the same height while you move **Length** or **Energy**, and the time under **Skip** and **Only** counts the photos you picked.
+* Dragging in the **Library** and **Timeline** works the same way everywhere: a space opens where the photo will land, it flies into place, and **Esc** sends it back.
+* Moving photos between **Takes** and **Outtakes**, **Remove from Project**, sorting, shuffling, **Auto Caption**, **Reset Style to Defaults** and **Keep Best Shots** show a notice with **Undo** in the middle of the preview.
+* **Outtakes** has a sort menu, and **Takes** and **Outtakes** share one header. Dragging near the top or bottom of either pane scrolls it.
+* Dragging a photo from the **Timeline** into **Outtakes** no longer flickers or leaves a ghost under the window.
+* **Library** and **Timeline** tiles sit closer together, and a selected tile is outlined inside its own edge.
+* Dragging the focus ring no longer blanks the photo's backdrop, and the backdrop moves together with the photo.
+* The focus ring always changes the photo that is under it, even while two photos overlap in a transition.
+* A slider's gold fill no longer breaks into dashes while you drag it.
+* The photo on stage turns sharp when you stop hovering over it, without a click.
+* **Long Story Short** no longer puts the same photo in the show twice when the project holds two copies of it.
+* **Long Story Short** keeps a photo that only has a file date next to the photos taken that day, instead of in the middle of another day.
+* A **Long Story Short** show no longer opens or closes on a multi-photo group.
+* **Keep Best** still finds similar shots when your Mac is low on free memory. It takes a little longer instead of skipping them.
+* Dragging photos to reorder the **Library** drops them where you aim. A group dropped back in its own place stays put, and a full group no longer splits when it cannot take another photo.
+* A full group shakes again in the **Library** when it cannot take another photo.
+* **Relink** works in one click, can fix a whole folder at once, updates the preview and **Timeline** right away, and is remembered after a restart.
+* In the Mac App Store version, export no longer fails at the very end because the folder could not be written to. It asks for the folder before rendering.
+* A finished export is kept, and shown in Finder, if it cannot be moved into your folder at the end.
+* Export stops before it starts when a photo or video is missing, instead of making a movie with blank slides.
+* Dragging many photos from Photos no longer freezes the window for a moment.
+* Fixed short freezes while the preview was drawing faces, and while the website download checked for an update.
+* After you scrub, the photo on stage turns sharp within a second, without another click.
+* The color glow around the preview has smooth gradients, and colors no longer turn grey where they blend.
+* On the **Timeline**, a whole selected group and one selected seat no longer look alike.
+* Look names such as **Golden Hour** no longer shrink to fit their chip. The Inspector starts wider, and **Library** thumbnails start one size smaller.
+
+On the Mac App Store, 1.3.0 replaces 1.2.10 and includes all of its fixes below.
+
 ## Version 1.2.10
 
 * Opening or saving a show, adding a folder, or exporting no longer freezes the window for a few seconds.
@@ -21,7 +53,7 @@ On the Mac App Store, 1.2.10 replaces 1.2.9 and includes all of its fixes below.
 * Switching between light and dark mode no longer hangs the app.
 * A small photo no longer keeps the app busy forever.
 * Fixed a crash at launch on macOS 14.
-* Long story short no longer freezes on Macs with few processor cores.
+* Long Story Short no longer freezes on Macs with few processor cores.
 
 ## Version 1.2.8
 
@@ -78,7 +110,7 @@ On the Mac App Store, 1.2.10 replaces 1.2.9 and includes all of its fixes below.
 
 ## Version 1.2.5
 
-* **Long story short** keeps the same longest length after **Fit Show to Music**, unless you moved the Energy slider yourself.
+* **Long Story Short** keeps the same longest length after **Fit Show to Music**, unless you moved the Energy slider yourself.
 * Changing Look updates the card border while you scrub. The old frame does not stay on the photo.
 * On an empty project, Escape closes the **Add photos & videos** menu.
 
@@ -89,12 +121,12 @@ Since the **1.2.2** App Store build (no separate 1.2.3 release).
 * Import from Photos: album and people cover thumbnails no longer stall on first load in large Photos libraries.
 * Importing several hundred assets at once no longer spikes memory use.
 * Clicking the spot Auto already chose for focus keeps the same background blur, and no longer makes the background jump.
-* Adding media waits until an import, **Long story short**, or opening a show has finished, so nothing gets lost.
+* Adding media waits until an import, **Long Story Short**, or opening a show has finished, so nothing gets lost.
 * Checking a lens box when none were checked keeps that effect on the slide. **How often** stays off until **Randomize Selected** or **Refract Bubbles** is on.
 * On a light opening card, **Anamorphic Streaks** draws a colored line behind the title words.
 * Someone lying down is left as shot. Auto-straighten no longer stands them up and tips the room.
 * After you rotate a photo, the blurred backdrop turns the same way as the card.
-* After **Long story short** finishes, its progress message clears from the preview and the status bar.
+* After **Long Story Short** finishes, its progress message clears from the preview and the status bar.
 * While Export or Warm Now has edits paused, clicking the preview no longer moves the focus spot.
 * Paste no longer leaves the loading screen stuck. Dragging from Photos.app no longer stops partway.
 * Adding photos to a show that already has photos no longer covers the whole preview while they load.
@@ -106,7 +138,7 @@ Since the **1.2.2** App Store build (no separate 1.2.3 release).
 
 ## Version 1.2.2
 
-* A big **Long story short** import no longer gets stuck partway through.
+* A big **Long Story Short** import no longer gets stuck partway through.
 
 ## Version 1.2.0
 
@@ -126,7 +158,7 @@ Since the **1.1.2** App Store build.
 * Importing the same photos again does not double the count.
 * Play fades the last group's backdrop into the end card.
 
-## Version 1.1: Long story short
+## Version 1.1: Long Story Short
 
 * Set Duration on a group is no longer capped by a video seat inside it.
 * Ungrouped photos play their own length instead of keeping the old group length.
